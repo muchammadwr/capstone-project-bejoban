@@ -1,0 +1,531 @@
+﻿kode_impor,nama,kategori_impor,kategori_ds,merek_impor,merek_ds,perbedaan,saran,qty,pendapatan,keuntungan
+AKS-0005,Center Ring Velg 106-67.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",1,250000,170000
+AKS-0006,Center Ring Velg 110.1-67.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",3,500000,260000
+AKS-0007,Center Ring Velg 73.1-56.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",3,450000,210000
+AKS-0008,Center Ring Velg 73.1-57.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",1,150000,70000
+AKS-0009,Center Ring Velg 73.1-60.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",8,1200000,400000
+AKS-0010,Center Ring Velg 73.1-64.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",1,150000,70000
+AKS-0011,Center Velg Velg 73.1-67.1,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",1,150000,70000
+AKS-0037,Nepel Aki,Aksesoris dan add on,Aki (Battery),,Lainnya/Tidak Terdeteksi,kategori berbeda,"keduanya masuk akal, sepakati satu",2,65000,65000
+AKS-0040,siler velg,Aksesoris dan add on,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,"pakai impor: aksesoris, agar permintaan velg tidak tercampur",9,195000,186000
+JSA-0012,Cas Aki,Jasa servis,Aki (Battery),,Lainnya/Tidak Terdeteksi,kategori berbeda,pakai impor: jasa tidak memakai stok,5,80000,80000
+JSA-0027,Repair Velg,Jasa servis,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,kategori berbeda,pakai impor: jasa tidak memakai stok,3,650000,650000
+JSA-0032,tambal ban dalam,Jasa servis,Ban Dalam (Inner Tube),,Lainnya/Tidak Terdeteksi,kategori berbeda,pakai impor: jasa tidak memakai stok,6,170000,-10000
+OLI-0001,Air Radiator,Oli dan cairan,Lainnya (Other),,Lainnya/Tidak Terdeteksi,kategori berbeda,"keduanya masuk akal, sepakati satu",8,395000,275000
+OLI-0009,Minyak rem,Oli dan cairan,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,kategori berbeda,"keduanya masuk akal, sepakati satu",2,148000,98000
+SPR-0007,Filter oli,Suku cadang,Oli & Pelumas (Oil),,Lainnya/Tidak Terdeteksi,kategori berbeda,"keduanya masuk akal, sepakati satu",12,565000,145000
+AKS-0032,Mur Roda Innova,Aksesoris dan add on,Sparepart & Aksesoris,,Innova,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,6,1485000,525000
+AKS-0033,Mur Roda Innova Pcs,Aksesoris dan add on,Sparepart & Aksesoris,,Innova,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,157,2355000,2355000
+AKS-0048,Whell Dop Isuzu Traga,Aksesoris dan add on,Sparepart & Aksesoris,,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,2,470000,70000
+AKS-0049,Whell dop L300,Aksesoris dan add on,Sparepart & Aksesoris,,L300,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,10,1170000,1170000
+AKS-0051,Whelldop Bejo Wheels L300,Aksesoris dan add on,Sparepart & Aksesoris,,L300,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,20,2480000,580000
+VLG-0001,Velg Carry lama R13 (SS/Futura),Velg,Velg (Wheel Rim),,Carry,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,4,2160000,560000
+VLG-0003,Velg L300 Pabo,Velg,Velg (Wheel Rim),Pabo,L300,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,32,29510000,7810000
+VLG-0005,Velg Ori Traga,Velg,Velg (Wheel Rim),,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,1,620000,100000
+VLG-0006,Velg Original L300,Velg,Velg (Wheel Rim),,L300,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,5,3250000,250000
+VLG-0007,Velg Pabo L300 (Ori),Velg,Velg (Wheel Rim),Pabo,L300,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,5,3375000,750000
+VLG-0008,velg Pabo L300 Celong Lebar 6.5,Velg,Velg (Wheel Rim),Pabo,L300,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,6,5940000,600000
+VLG-0009,Velg Pabo Traga Celong,Velg,Velg (Wheel Rim),Pabo,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,38,36760000,6360000
+VLG-0010,Velg Pabo Traga Celong (Coklat),Velg,Velg (Wheel Rim),Pabo,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,2,1950000,210000
+VLG-0011,Velg Pabo Traga Celong (Hitam),Velg,Velg (Wheel Rim),Pabo,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,18,17500000,1840000
+VLG-0012,Velg Pabo Traga celong (Putih),Velg,Velg (Wheel Rim),Pabo,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,6,5850000,630000
+VLG-0013,Velg Pako Apv 5x114 R14,Velg,Velg (Wheel Rim),Pako,Apv,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,2,2250000,180000
+VLG-0014,Velg Pako Kuda 5x114 R14,Velg,Velg (Wheel Rim),Pako,Kuda,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,25,29575000,3990000
+VLG-0015,"Velg pako kuda black polish 5x114,5",Velg,Velg (Wheel Rim),Pako,Kuda,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,4,5100000,560000
+VLG-0016,Velg Pako Traga R14,Velg,Velg (Wheel Rim),Pako,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,23,28650000,2900000
+VLG-0017,Velg Pako Traga R14 (Hitam),Velg,Velg (Wheel Rim),Pako,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,114,145650000,12045000
+VLG-0018,Velg Pako Traga R14 (Putih),Velg,Velg (Wheel Rim),Pako,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,31,39650000,3245000
+VLG-0019,Velg Pro Racing Kuda 5x114 R14,Velg,Velg (Wheel Rim),,Kuda,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,1,4200000,550000
+VLG-0020,Velg Traga Pabo,Velg,Velg (Wheel Rim),Pabo,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,4,3400000,1200000
+VLG-0021,Velg Traga Pro Racing,Velg,Velg (Wheel Rim),,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,9,12500000,-800000
+VLG-0022,Velg Traga Pro Racing Black,Velg,Velg (Wheel Rim),,Traga,DS berisi tipe kendaraan,pakai impor; tipe kendaraan sebaiknya kolom terpisah,8,10000000,800000
+AKS-0026,Lampu Vynix,Aksesoris dan add on,Sparepart & Aksesoris,Vynix,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,1,300000,300000
+BAN-0025,175-13 Maxmiller Pro,Ban,Ban (Tire),GT Radial,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,5,3390000,590000
+BAN-0104,195/50-16 BS Turanza ER33,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,3,5040000,540000
+BAN-0113,195/55-16 BS Turanza T6 DOT 25,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,2,2290000,460000
+BAN-0123,195/65-15 BS Ecopia Ep300,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,2,1900000,200000
+BAN-0136,195/70-14 Michellin bekas,Ban,Ban (Tire),Michelin,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,3,900000,675000
+BAN-0146,205/55-16 BS Ecopia 300,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,2,2550000,390000
+BAN-0152,205/55-16 second BS,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,6,1700000,1100000
+BAN-0159,205/65-15 bekas michellin,Ban,Ban (Tire),Michelin,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,6,1550000,950000
+BAN-0168,205/65-16 Ban Second BS,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,3,850000,550000
+BAN-0170,205/65-16 BS Ecopia EP300,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,25,27185000,2695000
+BAN-0175,205/70-15 BS Dueler AT,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,4,4640000,940000
+BAN-0184,215/50-17 BS Turanza T005A DOT 25,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,2,2600000,500000
+BAN-0189,215/55-17 Bridgetone Turanza T6,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,5,6875000,270000
+BAN-0218,225/60-18 Dynapro Hpx,Ban,Ban (Tire),Hankook,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,4,4800000,320000
+BAN-0226,225/75-16 Maxmiller Pro,Ban,Ban (Tire),GT Radial,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,8,9980000,820000
+BAN-0231,235/55-18 Ventus Prime 4,Ban,Ban (Tire),Hankook,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,6,7500000,580000
+BAN-0234,235/60-16 Dynapro HPX,Ban,Ban (Tire),Hankook,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,5,5930000,224000
+BAN-0236,235/60-18 Brigdestone Dueler HL,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,3,5670000,420000
+BAN-0248,245/70-16 Dynapro AT RF12,Ban,Ban (Tire),Hankook,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,4,5500000,300000
+BAN-0258,265/65-17 BS Dueler HT,Ban,Ban (Tire),Bridgestone,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,2,3700000,300000
+BMT-0001,100/80-14 Aspira Sportivo,Ban motor,Ban (Tire),Aspira,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,1,375000,43000
+OLI-0012,Oli Prima XP,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,1,195000,10000
+OLI-0013,Oli Prima XP 1L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,3,195000,27000
+OLI-0014,Oli Prima XP 4L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Lainnya/Tidak Terdeteksi,merek hanya di impor,pakai impor,4,1000000,140000
+AKI-0001,55D23L GS Kering,Aki,Aki (Battery),GS Astra,GS,,,1,1150000,125000
+AKI-0002,566LN3 GS MF,Aki,Aki (Battery),GS Astra,GS,,,1,2560000,160000
+AKI-0003,N 70Z GS Kering,Aki,Aki (Battery),GS Astra,GS,,,2,3150000,328160
+AKI-0004,NS 40Z GS Hybrid,Aki,Aki (Battery),GS Astra,GS,,,1,800000,81750
+AKI-0005,NS 40Z GS Kering,Aki,Aki (Battery),GS Astra,GS,,,1,900000,91360
+AKI-0006,NS 40ZL GS Hybrid,Aki,Aki (Battery),GS Astra,GS,,,2,1600000,163500
+AKI-0007,NS 40ZL GS Kering,Aki,Aki (Battery),GS Astra,GS,,,1,840000,31360
+AKI-0008,NS 60 GS Hybrid,Aki,Aki (Battery),GS Astra,GS,,,1,865000,84700
+AKI-0009,NS 60 GS Kering,Aki,Aki (Battery),GS Astra,GS,,,2,1945000,209920
+AKI-0010,NS 60L GS Hybrid,Aki,Aki (Battery),GS Astra,GS,,,1,850000,90000
+AKI-0011,NS 60L GS Kering,Aki,Aki (Battery),GS Astra,GS,,,1,910000,29920
+AKI-0012,NS 60L INCOE GOLD,Aki,Aki (Battery),Incoe,Incoe,,,1,750000,110000
+AKI-0013,NS 70 GS Hybrid,Aki,Aki (Battery),GS Astra,GS,,,1,1040000,15000
+AKI-0014,NS 70 GS Kering,Aki,Aki (Battery),GS Astra,GS,,,3,3685000,149240
+AKI-0015,NS 70 INCOE GOLD,Aki,Aki (Battery),Incoe,Incoe,,,1,1000000,138000
+AKS-0001,Antena Sirip,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,75000,25000
+AKS-0002,Baut,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,9,90000,0
+AKS-0003,Baut + Mur roda,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,65000,65000
+AKS-0004,Baut nap,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,39,990000,990000
+AKS-0012,Cop Tubeless Besi,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,13,190000,190000
+AKS-0013,Cop Tubeless Karet,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,109,1075000,1075000
+AKS-0014,Cover Brembo L,Aksesoris dan add on,Sparepart & Aksesoris,Brembo,Brembo,,,2,215000,55000
+AKS-0015,Dop,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,20000,16000
+AKS-0016,Folk Lamp,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,210000,210000
+AKS-0017,Kabel,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,8,55000,55000
+AKS-0018,Kaca Spion,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,85000,-15000
+AKS-0019,Karet Wipper,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,65000,65000
+AKS-0020,Kunci Sok,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,45000,45000
+AKS-0021,Lampu,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,6,190000,190000
+AKS-0022,Lampu kota,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,5,125000,115000
+AKS-0023,Lampu Led,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,400000,300000
+AKS-0024,Lampu rem,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,9,250000,250000
+AKS-0025,Lampu Sorot,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,150000,150000
+AKS-0027,Lem,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,10000,10000
+AKS-0028,Lugnut Rays / Project,Aksesoris dan add on,Sparepart & Aksesoris,Rays,Rays,,,3,600000,75000
+AKS-0029,Marset R15,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,4,200000,60000
+AKS-0030,Marset R16,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,8,525000,125000
+AKS-0031,Mur Racing D1,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,3,750000,150000
+AKS-0034,Mur roda kecil pcs,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,5000,2000
+AKS-0035,Mur Roda Pcs,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,118,1220000,1220000
+AKS-0036,Mur Roda Racing,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,14,1555000,785000
+AKS-0038,Sealer,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,9,270000,270000
+AKS-0039,Sikring,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,4,20000,20000
+AKS-0041,Soket,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,35000,35000
+AKS-0042,Spacer 4mm Pcs,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,7,140000,70000
+AKS-0043,Spacer 8mm Pcs,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,7,175000,108500
+AKS-0044,Tutup AS roda,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,20000,20000
+AKS-0045,Tutup Pentil Variasi,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,6,80000,50000
+AKS-0046,Wheel dop,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,16,665000,505000
+AKS-0047,Wheel Dop,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,200000,60000
+AKS-0050,Whelldop Bejo Wheels,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,450000,70000
+AKS-0052,wiper,Aksesoris dan add on,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,9,1230000,330000
+BAN-0001,1000 x 20 GT,Ban,Ban (Tire),GT Radial,GT,,,2,6000000,-100000
+BAN-0002,155/80-12 Dunlop SP10,Ban,Ban (Tire),Dunlop,Dunlop,,,25,12420000,1780000
+BAN-0003,165-13 8PR Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,51,39830000,3930000
+BAN-0004,165-13 8PR Dunlop LT5,Ban,Ban (Tire),Dunlop,Dunlop,,,74,50055000,4635000
+BAN-0005,165-13 8PR GT Maxmiller Pro,Ban,Ban (Tire),GT Radial,GT,,,3,1900000,277000
+BAN-0006,165-13 8PR Hankook Vantra LT,Ban,Ban (Tire),Hankook,Hankook,,,41,26825000,2885000
+BAN-0007,165-13 Sailun Commercio,Ban,Ban (Tire),Sailun,Sailun,,,23,12780000,1541000
+BAN-0008,165/60-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,3,1680000,174000
+BAN-0009,165/60-14 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,3,1440000,45000
+BAN-0010,165/65-13 Bridgestone Techno,Ban,Ban (Tire),Bridgestone,Bridgestone,,,4,2300000,148000
+BAN-0011,165/65-13 Gt ecotec,Ban,Ban (Tire),GT Radial,GT,,,2,1000000,160000
+BAN-0012,165/65-13 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,24,13260000,990000
+BAN-0013,165/65-13 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,19,8750000,296000
+BAN-0014,165/70-13 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,3,1770000,121500
+BAN-0015,165/80-13 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,14,7280000,700000
+BAN-0016,165/80-13 Forceum MT,Ban,Ban (Tire),Forceum,Forceum,,,12,7970000,1010000
+BAN-0017,165/80-13 GT Champiro Ecotec,Ban,Ban (Tire),GT Radial,GT,,,2,1040000,148000
+BAN-0018,165/80-13 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,40,20475000,1432300
+BAN-0019,165/80-13 Laufenn G fit EQ,Ban,Ban (Tire),Laufenn,Laufenn,,,27,11705000,311000
+BAN-0020,165/80-13 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,14,6260000,732500
+BAN-0021,175-13 8PR Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,82,66645000,5475000
+BAN-0022,175-13 8PR Dunlop LT5,Ban,Ban (Tire),Dunlop,Dunlop,,,65,46345000,4485000
+BAN-0023,175-13 8PR Hankook Vantra LT,Ban,Ban (Tire),Hankook,Hankook,,,28,20150000,1798000
+BAN-0024,175-13 8PR Michelin XCD2,Ban,Ban (Tire),Michelin,Michelin,,,31,41600000,3324410
+BAN-0026,175-13 Road X 8PR,Ban,Ban (Tire),RoadX,Road X,,,2,1240000,200000
+BAN-0027,175-13 SAILUN,Ban,Ban (Tire),Sailun,Sailun,,,2,1340000,200000
+BAN-0028,175-13 Sailun Comercio,Ban,Ban (Tire),Sailun,Sailun,,,20,11890000,1436000
+BAN-0029,175-14 Hankook vantra,Ban,Ban (Tire),Hankook,Hankook,,,2,1650000,69000
+BAN-0030,175/50-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,5,3700000,266000
+BAN-0031,175/65-14 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,9,7130000,856000
+BAN-0032,175/65-14 Bridgestone Ecopia,Ban,Ban (Tire),Bridgestone,Bridgestone,,,18,13320000,1170000
+BAN-0033,175/65-14 Dunlop Ec300,Ban,Ban (Tire),Dunlop,Dunlop,,,45,28590000,2854500
+BAN-0034,175/65-14 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,6,3700000,640000
+BAN-0035,175/65-14 GT Ecotec,Ban,Ban (Tire),GT Radial,GT,,,30,15960000,1948000
+BAN-0036,175/65-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,52,31370000,2453000
+BAN-0037,175/65-14 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,40,19740000,916000
+BAN-0038,175/65-14 Road X,Ban,Ban (Tire),RoadX,Road X,,,4,1960000,1960000
+BAN-0039,175/65-14 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,35,18245000,3567000
+BAN-0040,175/65-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,4,2760000,214000
+BAN-0041,175/65-15 Sailun Elite 2,Ban,Ban (Tire),Sailun,Sailun,,,8,4820000,729000
+BAN-0042,175/70-12 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,29,14640000,1792500
+BAN-0043,175/70-12 GT Champiro,Ban,Ban (Tire),GT Radial,GT,,,2,980000,160000
+BAN-0044,175/70-13 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,12,6720000,720000
+BAN-0045,175/70-13 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,26,13660000,1283500
+BAN-0046,175/70-13 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,28,12050000,620000
+BAN-0047,175/70-13 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,20,9250000,1417500
+BAN-0048,185-14 8PR Bison,Ban,Ban (Tire),,Lainnya/Tidak Terdeteksi,,,2,2200000,160000
+BAN-0049,185-14 8PR Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,228,205590000,13395000
+BAN-0050,185-14 8PR Dunlop LT5,Ban,Ban (Tire),Dunlop,Dunlop,,,107,88830000,7315000
+BAN-0051,185-14 8PR GT Maxmiller Pro,Ban,Ban (Tire),GT Radial,GT,,,2,1570000,200000
+BAN-0052,185-14 8PR Hankook Vantra LT,Ban,Ban (Tire),Hankook,Hankook,,,71,56960000,133000
+BAN-0053,185-14 8PR Michelin Agilis,Ban,Ban (Tire),Michelin,Michelin,,,17,25125000,1219300
+BAN-0054,185-14 Sailun Commercio,Ban,Ban (Tire),Sailun,Sailun,,,12,8200000,705000
+BAN-0055,185/55-15 Bridgestone Potenza,Ban,Ban (Tire),Bridgestone,Bridgestone,,,4,6400000,700000
+BAN-0056,185/55-15 GT GTX pro,Ban,Ban (Tire),GT Radial,GT,,,2,1440000,180000
+BAN-0057,185/55-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,18,13035000,904500
+BAN-0058,185/55-15 Laufenn S Fit Eq,Ban,Ban (Tire),Laufenn,Laufenn,,,15,8855000,131000
+BAN-0059,185/55-15 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,12,6910000,694000
+BAN-0060,185/55-16 BFGoodrich Adv Touring,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,7,7565000,845000
+BAN-0061,185/55-16 Bridgestone Techno,Ban,Ban (Tire),Bridgestone,Bridgestone,,,4,3600000,3599980
+BAN-0062,185/55-16 Hankook prime4,Ban,Ban (Tire),Hankook,Hankook,,,16,12920000,1184000
+BAN-0063,185/55-16 Hankook V2 concept,Ban,Ban (Tire),Hankook,Hankook,,,28,20155000,2762000
+BAN-0064,185/55-16 Laufenn EQ,Ban,Ban (Tire),Laufenn,Laufenn,,,11,6845000,448000
+BAN-0065,185/55-16 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,5,3115000,115000
+BAN-0066,185/60-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,3,2050000,141500
+BAN-0067,185/60-15 Bridgestone Techno,Ban,Ban (Tire),Bridgestone,Bridgestone,,,8,6320000,720000
+BAN-0068,185/60-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,28,21320000,1220000
+BAN-0069,185/60-15 Laufenn AS,Ban,Ban (Tire),Laufenn,Laufenn,,,18,11180000,3000
+BAN-0070,185/60-15 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,17,9950000,1398500
+BAN-0071,185/65-14 Bridgestone EP150,Ban,Ban (Tire),Bridgestone,Bridgestone,,,2,1600000,90000
+BAN-0072,185/65-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,14,9255000,596000
+BAN-0073,185/65-15 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,33,28310000,3920000
+BAN-0074,185/65-15 Bridgestone Ecopia,Ban,Ban (Tire),Bridgestone,Bridgestone,,,22,19410000,1986000
+BAN-0075,185/65-15 Dunlop EC300,Ban,Ban (Tire),Dunlop,Dunlop,,,60,46920000,3805500
+BAN-0076,185/65-15 Falken,Ban,Ban (Tire),Falken,Falken,,,4,2685000,385000
+BAN-0077,185/65-15 GT Ecotec,Ban,Ban (Tire),GT Radial,GT,,,30,20350000,2712000
+BAN-0078,185/65-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,114,76440000,5640000
+BAN-0079,185/65-15 Laufenn AS,Ban,Ban (Tire),Laufenn,Laufenn,,,39,21550000,464000
+BAN-0080,185/65-15 Road X,Ban,Ban (Tire),RoadX,Road X,,,2,1090000,1090000
+BAN-0081,185/65-15 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,27,15700000,1671000
+BAN-0082,185/70-13 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,18,10950000,632000
+BAN-0083,185/70-13 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,4,2075000,16000
+BAN-0084,185/70-14 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,21,19100000,3140000
+BAN-0085,185/70-14 Bridgestone Ecopia,Ban,Ban (Tire),Bridgestone,Bridgestone,,,49,36910000,3345000
+BAN-0086,185/70-14 Dunlop EC300+,Ban,Ban (Tire),Dunlop,Dunlop,,,33,22810000,2632000
+BAN-0087,185/70-14 Dunlop Sp10,Ban,Ban (Tire),Dunlop,Dunlop,,,59,39490000,3410000
+BAN-0088,185/70-14 GT Ecotec,Ban,Ban (Tire),GT Radial,GT,,,12,7500000,1200000
+BAN-0089,185/70-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,152,91305000,7585000
+BAN-0090,185/70-14 Laufenn AS,Ban,Ban (Tire),Laufenn,Laufenn,,,48,24425000,3305000
+BAN-0091,185/70-14 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,19,10070000,1300000
+BAN-0092,185/80-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,15,9920000,636000
+BAN-0093,195-14 8PR Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,71,76075000,6535000
+BAN-0094,195-14 8PR Hankook Vantra LT,Ban,Ban (Tire),Hankook,Hankook,,,35,31505000,5000
+BAN-0095,195-14 8PR Michelin Agilis,Ban,Ban (Tire),Michelin,Michelin,,,14,21400000,1122000
+BAN-0096,195-14 GT Maxmiller,Ban,Ban (Tire),GT Radial,GT,,,13,11640000,1103000
+BAN-0097,195-14 Sailun Commercio,Ban,Ban (Tire),Sailun,Sailun,,,15,11385000,915000
+BAN-0098,195-15 8PR Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,17,19535000,1675000
+BAN-0099,195-15 8PR Hankook Vantra LT,Ban,Ban (Tire),Hankook,Hankook,,,19,18300000,250000
+BAN-0100,195-15 8PR Michelin Agilis,Ban,Ban (Tire),Michelin,Michelin,,,10,16600000,762000
+BAN-0101,195/50-15 Hankook RS4,Ban,Ban (Tire),Hankook,Hankook,,,4,5800000,5800000
+BAN-0102,195/50-15 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,24,17620000,1076000
+BAN-0103,195/50-15 SAILUN,Ban,Ban (Tire),Sailun,Sailun,,,6,5120000,1000000
+BAN-0105,195/50-16 Dunlop Blue response,Ban,Ban (Tire),Dunlop,Dunlop,,,7,7175000,7175000
+BAN-0106,195/50-16 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,26,19480000,1396000
+BAN-0107,195/50-16 Laufenn EQ,Ban,Ban (Tire),Laufenn,Laufenn,,,21,13670000,422000
+BAN-0108,195/50-16 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,6,3960000,522000
+BAN-0109,195/55-15 GT SX2,Ban,Ban (Tire),GT Radial,GT,,,4,3300000,400000
+BAN-0110,195/55-15 Hankook Ventus V2,Ban,Ban (Tire),Hankook,Hankook,,,8,5960000,408000
+BAN-0111,195/55-15 SAILUN Attrezo R01,Ban,Ban (Tire),Sailun,Sailun,,,1,910000,120000
+BAN-0112,195/55-15 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,4,2580000,310000
+BAN-0114,195/55-16 Hankook Ventus Prime4,Ban,Ban (Tire),Hankook,Hankook,,,34,28010000,2086000
+BAN-0115,195/55-16 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,6,4160000,638000
+BAN-0116,195/60-15 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,4,2700000,380000
+BAN-0117,195/60-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,22,16270000,978000
+BAN-0118,195/60-15 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,7,4340000,32000
+BAN-0119,195/60-16 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,2,2170000,246000
+BAN-0120,195/60-16 Hankook kinergy,Ban,Ban (Tire),Hankook,Hankook,,,19,16130000,829000
+BAN-0121,195/65-15 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,20,19820000,2720000
+BAN-0122,195/65-15 Bridgestone EP150,Ban,Ban (Tire),Bridgestone,Bridgestone,,,4,3440000,192000
+BAN-0124,195/65-15 Falken,Ban,Ban (Tire),Falken,Falken,,,2,1450000,298000
+BAN-0125,195/65-15 GT Ecotec,Ban,Ban (Tire),GT Radial,GT,,,1,700000,100000
+BAN-0126,195/65-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,35,24160000,1641000
+BAN-0127,195/65-15 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,15,8525000,94000
+BAN-0128,195/65-15 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,11,6650000,798000
+BAN-0129,195/70-14 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,23,22300000,3900000
+BAN-0130,195/70-14 Bridgestone Techno,Ban,Ban (Tire),Bridgestone,Bridgestone,,,2,1600000,220000
+BAN-0131,195/70-14 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,2,1380000,260000
+BAN-0132,195/70-14 Falken,Ban,Ban (Tire),Falken,Falken,,,9,5295000,750000
+BAN-0133,195/70-14 GT,Ban,Ban (Tire),GT Radial,GT,,,1,650000,81000
+BAN-0134,195/70-14 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,53,35670000,2268500
+BAN-0135,195/70-14 Laufenn AS,Ban,Ban (Tire),Laufenn,Laufenn,,,10,5610000,-8000
+BAN-0137,195/75-14 Hankook Vantra Transit,Ban,Ban (Tire),Hankook,Hankook,,,8,7400000,-312000
+BAN-0138,195/75-14 Michelin XCD2,Ban,Ban (Tire),Michelin,Michelin,,,169,276785000,11780000
+BAN-0139,205/45-17 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,19,15230000,1719000
+BAN-0140,205/45-17 Hankook Ventus Prime4,Ban,Ban (Tire),Hankook,Hankook,,,2,1840000,96000
+BAN-0141,205/45-17 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,11,7510000,222000
+BAN-0142,205/45-17 Michelin Second C,Ban,Ban (Tire),Michelin,Michelin,,,1,300000,300000
+BAN-0143,205/50-17 Bridgestone Techno Sport,Ban,Ban (Tire),Bridgestone,Bridgestone,,,1,1050000,40000
+BAN-0144,205/50-17 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,7,6665000,509000
+BAN-0145,205/50-17 Laufenn AS,Ban,Ban (Tire),Laufenn,Laufenn,,,4,3340000,-44000
+BAN-0147,205/55-16 Dunlop Ec300,Ban,Ban (Tire),Dunlop,Dunlop,,,17,19000000,1342000
+BAN-0148,205/55-16 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,33,27740000,2074500
+BAN-0149,205/55-16 Hankook Ventus Prime 4,Ban,Ban (Tire),Hankook,Hankook,,,14,13830000,870000
+BAN-0150,205/55-16 Laufenn LH41,Ban,Ban (Tire),Laufenn,Laufenn,,,9,6555000,235000
+BAN-0151,205/55-16 Michelin Primacy4,Ban,Ban (Tire),Michelin,Michelin,,,2,3600000,400000
+BAN-0153,205/55-17 Dunlop Enasave Ec300,Ban,Ban (Tire),Dunlop,Dunlop,,,11,12615000,1068500
+BAN-0154,205/55-17 hankook ventus prime3,Ban,Ban (Tire),Hankook,Hankook,,,10,10260000,496000
+BAN-0155,205/60-16 Bridgestone Turanza,Ban,Ban (Tire),Bridgestone,Bridgestone,,,1,1500000,200000
+BAN-0156,205/60-16 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,11,8710000,1065000
+BAN-0157,205/60-16 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,12,11030000,538000
+BAN-0158,205/60-16 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,4,2880000,326000
+BAN-0160,205/65-15 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,22,23050000,1845000
+BAN-0161,205/65-15 Bridgestone Ecopia Ep300,Ban,Ban (Tire),Bridgestone,Bridgestone,,,21,20685000,1785000
+BAN-0162,205/65-15 Bridgestone Turanza T5,Ban,Ban (Tire),Bridgestone,Bridgestone,,,3,3600000,0
+BAN-0163,205/65-15 Dunlop R1,Ban,Ban (Tire),Dunlop,Dunlop,,,34,26780000,2490000
+BAN-0164,205/65-15 Falken,Ban,Ban (Tire),Falken,Falken,,,3,2295000,300000
+BAN-0165,205/65-15 GT Ecotec,Ban,Ban (Tire),GT Radial,GT,,,6,4490000,496000
+BAN-0166,205/65-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,78,57660000,3942000
+BAN-0167,205/65-15 Sailun Elite,Ban,Ban (Tire),Sailun,Sailun,,,23,14940000,1422000
+BAN-0169,205/65-16 BFGoodrich Adv,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,10,11120000,1500000
+BAN-0171,205/65-16 Dunlop Ec300,Ban,Ban (Tire),Dunlop,Dunlop,,,25,22805000,1805500
+BAN-0172,205/65-16 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,16,13645000,412500
+BAN-0173,205/65-16 Michelin Primacy 5,Ban,Ban (Tire),Michelin,Michelin,,,7,11950000,1800000
+BAN-0174,205/65-16 Second dunlop sc,Ban,Ban (Tire),Dunlop,Dunlop,,,3,1100000,1100000
+BAN-0176,205/70-15 Dunlop Blue Response,Ban,Ban (Tire),Dunlop,Dunlop,,,3,2775000,375000
+BAN-0177,205/70-15 Falken,Ban,Ban (Tire),Falken,Falken,,,4,3300000,300000
+BAN-0178,205/70-15 GT Ecotec,Ban,Ban (Tire),GT Radial,GT,,,2,1560000,180000
+BAN-0179,205/70-15 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,24,19125000,1229000
+BAN-0180,205/70-15 Michelin Agilis,Ban,Ban (Tire),Michelin,Michelin,,,4,6900000,397320
+BAN-0181,205/70-15 Sailun Commercio,Ban,Ban (Tire),Sailun,Sailun,,,4,3400000,236000
+BAN-0182,205/75-14 Michelin XCD2,Ban,Ban (Tire),Michelin,Michelin,,,323,545040000,25846000
+BAN-0183,215/45-17 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,7,5875000,395000
+BAN-0185,215/50-17 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,4,3920000,196000
+BAN-0186,215/50-17 Hankook Ventus Prime3,Ban,Ban (Tire),Hankook,Hankook,,,2,1830000,230000
+BAN-0187,215/50-17 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,4,3380000,98000
+BAN-0188,215/55-17 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,12,15710000,1580000
+BAN-0190,215/55-17 Dunlop Blue Response,Ban,Ban (Tire),Dunlop,Dunlop,,,10,11685000,7275000
+BAN-0191,215/55-17 Dunlop Sportmaxx Bekas,Ban,Ban (Tire),Dunlop,Dunlop,,,1,100000,0
+BAN-0192,215/55-17 Falken,Ban,Ban (Tire),Falken,Falken,,,2,2060000,220000
+BAN-0193,215/55-17 Hankook Ventus Prime4,Ban,Ban (Tire),Hankook,Hankook,,,32,33870000,1755500
+BAN-0194,215/55-17 Laufenn,Ban,Ban (Tire),Laufenn,Laufenn,,,5,4375000,320000
+BAN-0195,215/55-17 Michelin Primacy 5,Ban,Ban (Tire),Michelin,Michelin,,,2,3960000,760000
+BAN-0196,215/55-17 Second Dunlop,Ban,Ban (Tire),Dunlop,Dunlop,,,1,150000,150000
+BAN-0197,215/60-16 Sailun,Ban,Ban (Tire),Sailun,Sailun,,,2,1630000,189000
+BAN-0198,215/60-17 Bekas Dunlop Ec300,Ban,Ban (Tire),Dunlop,Dunlop,,,2,600000,300000
+BAN-0199,215/60-17 Bridgestone Alenza,Ban,Ban (Tire),Bridgestone,Bridgestone,,,6,8900000,914000
+BAN-0200,215/60-17 Dunlop ec300,Ban,Ban (Tire),Dunlop,Dunlop,,,25,25645000,2759000
+BAN-0201,215/60-17 Hankook Kinergy,Ban,Ban (Tire),Hankook,Hankook,,,12,11950000,487500
+BAN-0202,215/65-16 BFGoodrich,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,4,4800000,400000
+BAN-0203,215/65-16 Dunlop ST20,Ban,Ban (Tire),Dunlop,Dunlop,,,12,12770000,1126000
+BAN-0204,215/65-16 Hankook Dynapro HT,Ban,Ban (Tire),Hankook,Hankook,,,12,11350000,438500
+BAN-0205,225/35-20 Accelera PHI,Ban,Ban (Tire),Accelera,Accelera,,,2,2840000,640000
+BAN-0206,225/40-18 Hankook V2 Concept,Ban,Ban (Tire),Hankook,Hankook,,,2,2000000,88000
+BAN-0207,225/40-18 michelin pilot sport 5,Ban,Ban (Tire),Michelin,Michelin,,,4,9460000,900000
+BAN-0208,225/45-17 GT Champiro SX2,Ban,Ban (Tire),GT Radial,GT,,,2,2400000,600000
+BAN-0209,225/45-18 Michelin Primacy5,Ban,Ban (Tire),Michelin,Michelin,,,2,4700000,4700000
+BAN-0210,225/50-18 Dunlop blue respon,Ban,Ban (Tire),Dunlop,Dunlop,,,4,5600000,696000
+BAN-0211,225/50-18 Hankook Ventus Prime 4,Ban,Ban (Tire),Hankook,Hankook,,,12,13640000,912000
+BAN-0212,225/50-18 Michelin Primacy 5,Ban,Ban (Tire),Michelin,Michelin,,,4,9800000,9800000
+BAN-0213,225/55-17 hankook v prime4,Ban,Ban (Tire),Hankook,Hankook,,,8,9440000,360000
+BAN-0214,225/55-18 Bridgestone Turanza T006,Ban,Ban (Tire),Bridgestone,Bridgestone,,,1,1450000,170000
+BAN-0215,225/55-19 Hankook Ventus Prime 4,Ban,Ban (Tire),Hankook,Hankook,,,4,7600000,280000
+BAN-0216,225/55-19 Michelin Primacy Suv+,Ban,Ban (Tire),Michelin,Michelin,,,1,2940000,155000
+BAN-0217,225/60-17 Hankook Ventus Prime4,Ban,Ban (Tire),Hankook,Hankook,,,6,7000000,424000
+BAN-0219,225/65-17 BFGoodrich AT K03,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,4,19400000,1000000
+BAN-0220,225/65-17 Bridgestone Dueler,Ban,Ban (Tire),Bridgestone,Bridgestone,,,1,1400000,175000
+BAN-0221,225/65-17 Hankook Dynapro HT,Ban,Ban (Tire),Hankook,Hankook,,,5,5400000,130000
+BAN-0222,225/65-17 Sailun,Ban,Ban (Tire),Sailun,Sailun,,,8,6660000,1216000
+BAN-0223,225/75-15 Michelin XCD2,Ban,Ban (Tire),Michelin,Michelin,,,31,56430000,3713000
+BAN-0224,225/75-16 Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,5,7690000,490000
+BAN-0225,225/75-16 Hankook vantra,Ban,Ban (Tire),Hankook,Hankook,,,6,8050000,-20000
+BAN-0227,235/45-19 Accelera PHI,Ban,Ban (Tire),Accelera,Accelera,,,2,2750000,550000
+BAN-0228,235/50-18 Dunlop Blue Response,Ban,Ban (Tire),Dunlop,Dunlop,,,14,18200000,1680000
+BAN-0229,235/50-18 Hankook Ventus Prime4,Ban,Ban (Tire),Hankook,Hankook,,,16,19960000,1382000
+BAN-0230,235/50-18 Michelin primacy 5,Ban,Ban (Tire),Michelin,Michelin,,,13,32460000,3585000
+BAN-0232,235/60-16 Dunlop AT5,Ban,Ban (Tire),Dunlop,Dunlop,,,4,5280000,560000
+BAN-0233,235/60-16 Dunlop ST 20,Ban,Ban (Tire),Dunlop,Dunlop,,,1,1320000,85000
+BAN-0235,235/60-16 Hankook Dynapro HT,Ban,Ban (Tire),Hankook,Hankook,,,1,1250000,200000
+BAN-0237,235/60-18 Hankook Dynapro HPX,Ban,Ban (Tire),Hankook,Hankook,,,2,2550000,162000
+BAN-0238,235/65-16 Bridgestone Duravis,Ban,Ban (Tire),Bridgestone,Bridgestone,,,10,17090000,1670000
+BAN-0239,235/65-16 Hankook Vantra Transit,Ban,Ban (Tire),Hankook,Hankook,,,4,6320000,188000
+BAN-0240,235/65-16 Michelin Agilis 3,Ban,Ban (Tire),Michelin,Michelin,,,12,23070000,1314000
+BAN-0241,235/65-16 Sailun Commercio,Ban,Ban (Tire),Sailun,Sailun,,,4,4740000,440000
+BAN-0242,235/70-15 GT Bridgestone Dueler H/L,Ban,Ban (Tire),Bridgestone,Bridgestone,,,4,5440000,500000
+BAN-0243,235/70-15 Savero AT PRO,Ban,Ban (Tire),GT Radial,Savero,,,21,22060000,1855000
+BAN-0244,235/75-15 GT Savero M/T,Ban,Ban (Tire),GT Radial,Savero,,,2,2450000,250000
+BAN-0245,235/75-15 Savero AT PRO,Ban,Ban (Tire),GT Radial,Savero,,,24,25750000,2285000
+BAN-0246,245/45-17 Sailun ZSR2,Ban,Ban (Tire),Sailun,Sailun,,,1,960000,57000
+BAN-0247,245/70-16 Dunlop AT5,Ban,Ban (Tire),Dunlop,Dunlop,,,2,2900000,400000
+BAN-0249,255/45-18 Hankook Ventus Prime 4,Ban,Ban (Tire),Hankook,Hankook,,,2,3600000,150000
+BAN-0250,255/45-18 Michelin Primacy 5,Ban,Ban (Tire),Michelin,Michelin,,,2,6300000,800000
+BAN-0251,265/60-18 Bridgestone Dueler HT,Ban,Ban (Tire),Bridgestone,Bridgestone,,,14,33600000,1680000
+BAN-0252,265/60-18 Dunlop AT25,Ban,Ban (Tire),Dunlop,Dunlop,,,16,30190000,1645000
+BAN-0253,265/60-18 Hankook Dynapro AT RF12,Ban,Ban (Tire),Hankook,Hankook,,,25,41180000,-1088000
+BAN-0254,265/60-18 Hankook Dynapro MT,Ban,Ban (Tire),Hankook,Hankook,,,4,7740000,540000
+BAN-0255,265/60-18 Hankook HPX,Ban,Ban (Tire),Hankook,Hankook,,,6,9300000,272000
+BAN-0256,265/60-18 Michelin Primacy SUV,Ban,Ban (Tire),Michelin,Michelin,,,22,69200000,8810000
+BAN-0257,265/60-18 Sailun Tcon,Ban,Ban (Tire),Sailun,Sailun,,,4,4220000,468000
+BAN-0259,265/65-17 Hankook Dynapro HT,Ban,Ban (Tire),Hankook,Hankook,,,8,11760000,120000
+BAN-0260,265/70-16 Bridgestone Dueler AT,Ban,Ban (Tire),Bridgestone,Bridgestone,,,2,3900000,200000
+BAN-0261,265/70-16 Dunlop AT 20,Ban,Ban (Tire),Dunlop,Dunlop,,,2,3000000,100000
+BAN-0262,265/70-16 Laufenn AT,Ban,Ban (Tire),Laufenn,Laufenn,,,4,5400000,480000
+BAN-0263,275/65-18 Maxxis AT 980,Ban,Ban (Tire),Maxxis,Maxxis,,,1,2470000,246000
+BAN-0264,"27x8,5-14 Hankook Dynapro MT",Ban,Ban (Tire),Hankook,Hankook,,,23,24295000,859000
+BAN-0265,27X8.5-14 GT Savero,Ban,Ban (Tire),GT Radial,Savero,,,8,7900000,1012000
+BAN-0266,285/55-20 BFG,Ban,Ban (Tire),BFGoodrich,BFG,,,4,29800000,1200000
+BAN-0267,285/70-17 Bfgoodrich AT KO3,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,4,26200000,26200000
+BAN-0268,285/75-16 BFG All Terrain KO3,Ban,Ban (Tire),BFGoodrich,BFG,,,4,22160000,1260000
+BAN-0269,285/75-17 BFGoodrich TA K03,Ban,Ban (Tire),BFGoodrich,BFGoodrich,,,4,27500000,900000
+BAN-0270,"30x9,5-15 Accelera MT01",Ban,Ban (Tire),Accelera,Accelera,,,5,6150000,6150000
+BAN-0271,30X9.5-15 hankook dynapro MT,Ban,Ban (Tire),Hankook,Hankook,,,7,9795000,345000
+BAN-0272,31X10.5-15 Bridgestone Dueler MT 674,Ban,Ban (Tire),Bridgestone,Bridgestone,,,4,8120000,520000
+BAN-0273,31X10.5-15 Delium Terra Raider A/TX,Ban,Ban (Tire),Delium,Delium,,,4,6340000,6340000
+BAN-0274,31x10.5-15 Dunlop AT5,Ban,Ban (Tire),Dunlop,Dunlop,,,5,7825000,0
+BAN-0275,31X10.5-15 Hankook Dynapro MT,Ban,Ban (Tire),Hankook,Hankook,,,5,7580000,400000
+BAN-0276,31X10.5-15 Savero Komodo xtreme,Ban,Ban (Tire),GT Radial,Savero,,,8,12080000,880000
+BAN-0277,31X10.5-15 Savero MT Pro,Ban,Ban (Tire),GT Radial,Savero,,,1,1400000,115000
+BAN-0278,32x11.5-15 Hankook dynapro MT2,Ban,Ban (Tire),Hankook,Hankook,,,4,9400000,280000
+BAN-0279,"33 x 12,5 x 15 Accelera MT 01",Ban,Ban (Tire),Accelera,Accelera,,,1,1775000,175000
+BAN-0280,"33x10,5-15 Delium Terramania",Ban,Ban (Tire),Delium,Delium,,,24,45020000,3420000
+BAN-0281,"33x12,5-15 Accelera",Ban,Ban (Tire),Accelera,Accelera,,,1,1775000,175000
+BAN-0282,33x12.5-15 GT Savero MT,Ban,Ban (Tire),GT Radial,Savero,,,2,3600000,650000
+BAN-0283,"35x10,5-15 Delium Terra Mania",Ban,Ban (Tire),Delium,Delium,,,8,18000000,1440000
+BAN-0284,500-12 Gajah Tunggal,Ban,Ban (Tire),Gajah Tunggal,Gajah Tunggal,,,20,8250000,1550000
+BAN-0285,550-13 Gajah Tunggal,Ban,Ban (Tire),Gajah Tunggal,Gajah Tunggal,,,17,8830000,1375000
+BAN-0286,640-13 Gajah Tunggal,Ban,Ban (Tire),Gajah Tunggal,Gajah Tunggal,,,15,8475000,1275000
+BAN-0287,700-14 Gajah Tunggal,Ban,Ban (Tire),Gajah Tunggal,Gajah Tunggal,,,22,14595000,1555000
+BAN-0288,750-15 Aeolus,Ban,Ban (Tire),Aeolus,Aeolus,,,27,56545000,3370000
+BAN-0289,750-15 Gajah tunggal,Ban,Ban (Tire),Gajah Tunggal,Gajah Tunggal,,,9,11280000,520000
+BAN-0290,750-16 Aeolus Batik halus,Ban,Ban (Tire),Aeolus,Aeolus,,,21,44410000,1400000
+BAN-0291,750-16 Gajah Tunggal,Ban,Ban (Tire),Gajah Tunggal,Gajah Tunggal,,,6,9210000,750000
+BAN-0292,750-16 Goodyear,Ban,Ban (Tire),Goodyear,Goodyear,,,8,12000000,1280000
+BAN-0293,750-16 Swallow,Ban,Ban (Tire),Swallow,Swallow,,,5,7425000,475000
+BAN-0294,Accelera 235/55/18 iota,Ban,Ban (Tire),Accelera,Accelera,,,1,1075000,105000
+BAN-0295,Ban Second,Ban,Ban (Tire),,Lainnya/Tidak Terdeteksi,,,2,1340000,740000
+BDL-0001,Ban Dalam 12 GT,Ban dalam,Ban Dalam (Inner Tube),GT Radial,GT,,,2,210000,60000
+BDL-0002,Ban Dalam 12 Indotube,Ban dalam,Ban Dalam (Inner Tube),Indotube,Indotube,,,4,280000,72000
+BDL-0003,Ban dalam 12 NYB,Ban dalam,Ban Dalam (Inner Tube),NYB,NYB,,,4,300000,66800
+BDL-0004,Ban Dalam 13 GT,Ban dalam,Ban Dalam (Inner Tube),GT Radial,GT,,,16,2160000,480000
+BDL-0005,Ban Dalam 13 IBK,Ban dalam,Ban Dalam (Inner Tube),IBK,IBK,,,11,990000,440000
+BDL-0006,Ban dalam 13 NYB,Ban dalam,Ban Dalam (Inner Tube),NYB,NYB,,,4,320000,81800
+BDL-0007,Ban Dalam 14 GT,Ban dalam,Ban Dalam (Inner Tube),GT Radial,GT,,,42,6610000,1470000
+BDL-0008,Ban Dalam 14 IBK,Ban dalam,Ban Dalam (Inner Tube),IBK,IBK,,,9,945000,342000
+BDL-0009,Ban Dalam 14 Indotube,Ban dalam,Ban Dalam (Inner Tube),Indotube,Indotube,,,18,1690000,340000
+BDL-0010,Ban Dalam 15 GT Cop Panjang,Ban dalam,Ban Dalam (Inner Tube),GT Radial,GT,,,14,2660000,280000
+BDL-0011,Ban dalam 15 GT Cop Pendek,Ban dalam,Ban Dalam (Inner Tube),GT Radial,GT,,,23,4370000,690000
+BDL-0012,Ban Dalam 15 IBK Pendek,Ban dalam,Ban Dalam (Inner Tube),IBK,IBK,,,23,2830000,852000
+BDL-0013,Ban Dalam 15 Indotube Cop Pendek,Ban dalam,Ban Dalam (Inner Tube),Indotube,Indotube,,,15,1690000,220000
+BDL-0014,Ban dalam 16 GT Cop Panjang,Ban dalam,Ban Dalam (Inner Tube),GT Radial,GT,,,7,1470000,210000
+BDL-0015,Ban dalam R17,Ban dalam,Ban Dalam (Inner Tube),,Lainnya/Tidak Terdeteksi,,,1,45000,8600
+BDL-0016,Ban dalam sepeda,Ban dalam,Ban Dalam (Inner Tube),,Lainnya/Tidak Terdeteksi,,,1,35000,35000
+BMT-0002,100/80-14 IRC,Ban motor,Ban (Tire),IRC,IRC,,,1,320000,45000
+BMT-0003,100/80-14 Maxxis Diamond,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,640000,90000
+BMT-0004,100/80-14 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,360000,50000
+BMT-0005,100/90-12 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,300000,50000
+BMT-0006,110/70-12 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,740000,88000
+BMT-0007,110/70-13 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,335000,35000
+BMT-0008,110/90-12 Maxxis M922,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,620000,94000
+BMT-0009,110/90-12 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,360000,50000
+BMT-0010,120/70-10 Maxxis M6017,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,340000,25000
+BMT-0011,120/70-12 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,800000,94000
+BMT-0012,120/70-14 IRC,Ban motor,Ban (Tire),IRC,IRC,,,1,375000,49420
+BMT-0013,120/70-14 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,850000,70000
+BMT-0014,120/70-17 Maxxis Victra CT,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,550000,50000
+BMT-0015,130/70-12 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,530000,50000
+BMT-0016,130/70-13 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,860000,80000
+BMT-0017,130/70-17 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,560000,35000
+BMT-0018,140/70-13 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,2,920000,100000
+BMT-0019,140/70-14 IRC,Ban motor,Ban (Tire),IRC,IRC,,,1,475000,50000
+BMT-0020,140/70-14 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,525000,35000
+BMT-0021,300-17 SP1,Ban motor,Ban (Tire),,Lainnya/Tidak Terdeteksi,,,1,285000,47750
+BMT-0022,300-8 Ban Sepeda Listrik,Ban motor,Ban (Tire),,Lainnya/Tidak Terdeteksi,,,1,140000,140000
+BMT-0023,70/90-17 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,250000,38000
+BMT-0024,80/80-17 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,290000,40000
+BMT-0025,80/90-14 Maxxis Diamond,Ban motor,Ban (Tire),Maxxis,Maxxis,,,3,720000,150000
+BMT-0026,80/90-14 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,275000,38000
+BMT-0027,80/90-14 Pirelli,Ban motor,Ban (Tire),Pirelli,Pirelli,,,1,360000,64000
+BMT-0028,80/90-17 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,290000,35000
+BMT-0029,90/80-14 Maxxis Diamond,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,265000,39000
+BMT-0030,90/80-14 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,315000,44000
+BMT-0031,90/80-17 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,350000,40000
+BMT-0032,90/80-17 Swallow,Ban motor,Ban (Tire),Swallow,Swallow,,,1,340000,340000
+BMT-0033,90/90-14 IRC,Ban motor,Ban (Tire),IRC,IRC,,,2,585000,115000
+BMT-0034,90/90-14 Maxxis Diamond,Ban motor,Ban (Tire),Maxxis,Maxxis,,,6,1650000,222000
+BMT-0035,90/90-14 Maxxis Victra,Ban motor,Ban (Tire),Maxxis,Maxxis,,,1,325000,35000
+BMT-0036,90/90-14 Pirelli,Ban motor,Ban (Tire),Pirelli,Pirelli,,,2,770000,114000
+BMT-0037,swallow slash 100/80_17,Ban motor,Ban (Tire),Swallow,Swallow,,,1,400000,50000
+BMT-0038,swallow slash 80/80-17,Ban motor,Ban (Tire),Swallow,Swallow,,,1,290000,50000
+JSA-0001,"Balance 12-15""",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,1105,27505000,27505000
+JSA-0002,"Balance 16-19""",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,507,15065000,15065000
+JSA-0003,"Balance 20"" up",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,5,175000,175000
+JSA-0004,Balance 31 up,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,1,40000,40000
+JSA-0005,Baut camber + pasang,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,23,1850000,159500
+JSA-0006,Bongkar + Pasang ban,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,865,25910000,25910000
+JSA-0007,Bongkar / Pasang Ban 31 Up,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,9,270000,270000
+JSA-0008,Bongkar / Pasang Ban 33 Up,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,28,1040000,1040000
+JSA-0009,Bongkar ban saja,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,39,580000,580000
+JSA-0010,Bongkar Pasang Ban 31 up,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,8,400000,400000
+JSA-0011,Bongkar pasang ban sepeda,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,18,350000,350000
+JSA-0013,Cek Angin Biasa,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,28,140000,140000
+JSA-0014,Cek nitrogen 4 ban,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,355,5330000,5330000
+JSA-0015,Ganti cop + Nitrogen,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,1,15000,15000
+JSA-0016,Jasa Home Sevice,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,9,565000,565000
+JSA-0017,Jasa lain lain,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,4,150000,-50000
+JSA-0018,Jasa las,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,1,150000,50000
+JSA-0019,Jasa ongkir,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,4,424000,423996
+JSA-0020,Jasa Pasang,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,19,895000,895000
+JSA-0021,Kuras Nitrogen,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,213,3195000,3195000
+JSA-0022,Nitrogen,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,27,135000,135000
+JSA-0023,"Paket Spooring & Balancing 12-15""",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,301,69230000,69230000
+JSA-0024,"Paket Spooring & Balancing 16-19""",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,176,49280000,49280000
+JSA-0025,"Paket Spooring & Balancing 20"" up",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,2,660000,660000
+JSA-0026,Pasang ban saja,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,51,765000,765000
+JSA-0028,Rotasi Ban,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,325,3270000,3270000
+JSA-0029,"Spooring 12-15""",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,584,87600000,87600000
+JSA-0030,"Spooring 16-19""",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,195,34125000,34125000
+JSA-0031,"Spooring 20"" up",Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,3,600000,600000
+JSA-0033,Tambal Cacing,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,68,1360000,1360000
+JSA-0034,Tambal cacing sepeda motor,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,7,105000,105000
+JSA-0035,Tambal Dalam,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,391,23405000,23405000
+JSA-0036,Tambal Dalam Sepeda Motor,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,5,200000,200000
+JSA-0037,Tambal Dinding Big,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,3,300000,300000
+JSA-0038,Tambal Dinding Small,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,26,2060000,1748000
+JSA-0039,Tie rod + bongkar pasang,Jasa servis,Jasa & Service,,Lainnya/Tidak Terdeteksi,,,3,1025000,275000
+LLN-0001,Minuman,Lain-lain,Lainnya (Other),,Lainnya/Tidak Terdeteksi,,,186,930000,186000
+LLN-0002,Rave,Lain-lain,Lainnya (Other),,Lainnya/Tidak Terdeteksi,,,2,500000,395000
+OLI-0002,Castrol Matic 10w-30,Oli dan cairan,Oli & Pelumas (Oil),Castrol,Castrol,,,1,80000,10000
+OLI-0003,Deltalube SAE40 - 1L,Oli dan cairan,Oli & Pelumas (Oil),Deltalube,Deltalube,,,3,375000,27000
+OLI-0004,Deltalube SAE40 - 5L,Oli dan cairan,Oli & Pelumas (Oil),Deltalube,Deltalube,,,1,615000,45000
+OLI-0005,Meditran SX 1L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Meditran,,,1,75000,20000
+OLI-0006,Meditran SX 4L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Meditran,,,1,275000,74000
+OLI-0007,Mesran Super 1 Liter,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Mesran,,,7,350000,70000
+OLI-0008,Mesran Super Galon,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,Mesran,,,3,705000,90000
+OLI-0010,Motul H-tech 100 plus 5W-30,Oli dan cairan,Oli & Pelumas (Oil),Motul,Motul,,,2,1140000,140000
+OLI-0011,oli castrol 10W-40 Galon,Oli dan cairan,Oli & Pelumas (Oil),Castrol,Castrol,,,1,350000,0
+OLI-0015,Shell Helix ECO,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,1,340000,40000
+OLI-0016,Shell Helix ECO 5-30 3L,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,3,735000,75000
+OLI-0017,Shell HX3 Botol,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,30,1695000,174000
+OLI-0018,Shell HX3 Galon,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,9,2070000,315000
+OLI-0019,Shell HX5 Botol,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,13,1095000,109000
+OLI-0020,Shell HX5 Galon,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,17,5700000,510000
+OLI-0021,Shell HX6 Botol,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,32,2845000,381000
+OLI-0022,Shell HX6 Galon,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,19,6530000,686000
+OLI-0023,Shell HX7 Botol,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,2,240000,24000
+OLI-0024,Shell HX7 Galon,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,8,3660000,380000
+OLI-0025,Shell Rimula R2 SAE-40,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,1,260000,60000
+OLI-0026,Shell Rimula R4X Botol,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,10,700000,100000
+OLI-0027,Shell Rimula R4x Galon,Oli dan cairan,Oli & Pelumas (Oil),Shell,Shell,,,11,3735000,440000
+OLI-0028,TMO 10-40 1L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,TMO,,,1,95000,20000
+OLI-0029,TMO 10-40 4L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,TMO,,,2,750000,150000
+OLI-0030,TMO 15-40 1L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,TMO,,,21,1890000,315000
+OLI-0031,TMO 15-40 4L,Oli dan cairan,Oli & Pelumas (Oil),Pertamina,TMO,,,3,1080000,210000
+SPR-0001,Ball joint,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,7,2225000,300000
+SPR-0002,Belkring,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,150000,150000
+SPR-0003,Bosh Arm,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,150000,150000
+SPR-0004,Boss Belkring,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,150000,150000
+SPR-0005,Boss joint,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,10,2165000,2165000
+SPR-0006,Boss stabil,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,50000,50000
+SPR-0008,kampas rem,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,26,5925000,-2005000
+SPR-0009,Karet Engine,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,300000,300000
+SPR-0010,Karet Skok,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,13,1220000,-80000
+SPR-0011,Karet Stabil,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,40000,40000
+SPR-0012,Karet stir,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,35000,35000
+SPR-0013,karet suport,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,11,1190000,-185000
+SPR-0014,Long Tie Rod,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,4,650000,250000
+SPR-0015,Rack end,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,10,2560000,560000
+SPR-0016,Shock,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,2,1065000,-235000
+SPR-0017,Shock Breaker,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,1,540000,-20000
+SPR-0018,Stang Serep,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,3,260000,260000
+SPR-0019,support shock,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,16,1725000,15000
+SPR-0020,Tierot,Suku cadang,Sparepart & Aksesoris,,Lainnya/Tidak Terdeteksi,,,7,2145000,1445000
+VLG-0002,Velg Daytona R14 (5 pcs),Velg,Velg (Wheel Rim),Daytona,Daytona,,,34,40100000,9500000
+VLG-0004,Velg Modular R14 5x114,Velg,Velg (Wheel Rim),,Lainnya/Tidak Terdeteksi,,,8,7800000,600000
