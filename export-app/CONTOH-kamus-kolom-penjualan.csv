@@ -1,0 +1,16 @@
+﻿kolom,tipe_data_csv,sumber_sistem,contoh_sintetis,arti_dan_aturan
+detail_id,integer,DetailTransaksi.id,1,"ID unik setiap baris detail. Semua ID dan nilai pada contoh ini buatan, tidak merujuk data owner atau database aplikasi."
+nomor_transaksi,teks,Transaksi.nomor,TRX-CONTOH-001,Nomor nota. Dapat berulang pada beberapa baris produk atau batch. Pola nomor CONTOH hanya untuk dummy. Total nota diperoleh dari SUM(subtotal) per nomor_transaksi.
+status,teks,Transaksi.status,selesai,"Contoh mengikuti kasir saat ini: semua selesai. Untuk analisis penjualan dan forecasting, transaksi void tidak dihitung. Fitur void belum dicontohkan."
+waktu_transaksi_wib,teks ISO 8601,"Transaksi.waktuTransaksi, dikonversi ke WIB",2026-12-10T10:00:00+07:00,Database menyimpan UTC. Ekspor usulan ini memakai WIB eksplisit (+07:00). Tentukan hari dan minggu setelah konversi zona waktu.
+cabang_kode,teks,Cabang.kode,BTU,"Kode cabang: BTU untuk Toko Utama, KRG untuk Karanglo. Dipakai bersama produk_kode untuk mengelompokkan penjualan."
+produk_kode,teks,Produk.kode,CONTOH-BAN-001,Kode contoh sengaja memakai awalan CONTOH. Pada data sungguhan gunakan kode master produk aplikasi dan petakan ke identitas produk pada dataset owner.
+nama_produk,teks,Produk.nama,Ban Contoh A,Nama dari master produk saat data diekspor. Membantu pemetaan dataset owner; bukan snapshot nama historis yang disimpan di detail transaksi.
+kategori,teks,Kategori.nama,Ban,"Nama kategori master saat ekspor, misalnya Ban, Velg, atau Oli. Contoh hanya memuat barang berstok; jasa belum didukung kasir saat ini."
+merek,teks atau kosong,Produk.merek,Merek Contoh A,Boleh kosong jika tidak tersedia pada master. Merek pada contoh sepenuhnya buatan.
+ukuran,teks atau kosong,Produk.ukuran,185/65 R15,"Boleh kosong. Pertahankan sebagai teks karena ukuran dapat berisi garis miring, huruf, atau satuan."
+batch_id,integer atau kosong,DetailTransaksi.batchId,101,"Contoh barang selalu memiliki batch. Satu produk dalam satu nota dapat terpecah menjadi beberapa baris FIFO. Jangan menghapus baris hanya karena nota dan produk sama. Schema menyediakan batch kosong untuk jasa, tetapi jasa belum dicontohkan."
+jumlah,integer,DetailTransaksi.jumlah,2,"Jumlah barang dalam pcs (satuan dasar kasir saat ini). Total terjual dihitung dengan SUM(jumlah), bukan menghitung baris."
+harga_satuan,integer rupiah,DetailTransaksi.hargaSatuan,650000,"Harga jual per pcs yang tersimpan pada transaksi sesuai batch saat penjualan. Angka rupiah tanpa Rp, pemisah ribuan, atau sen."
+diskon_rupiah,integer rupiah,DetailTransaksi.diskon,0,Seluruh contoh 0 karena diskon belum didukung jalur kasir saat ini. Aturan diskon nonnol dan pembagiannya masih perlu disepakati; contoh ini tidak menetapkan rumus diskon.
+subtotal,integer rupiah,DetailTransaksi.subtotal,1300000,Untuk seluruh contoh tanpa diskon: jumlah x harga_satuan. Nilai penjualan diperoleh dari SUM(subtotal). Tidak mengulang total_nota pada setiap baris.
