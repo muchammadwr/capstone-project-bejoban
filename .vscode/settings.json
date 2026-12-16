@@ -1,0 +1,13 @@
+{
+  "ruff.lint.select": [
+    "E9",
+    "F"
+  ],
+  "ruff.lint.ignore": [
+    "I001",
+    "E402"
+  ],
+  "cSpell.enabled": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000
+}
