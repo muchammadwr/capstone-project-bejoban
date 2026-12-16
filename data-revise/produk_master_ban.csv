@@ -1,0 +1,334 @@
+kode,kategori,merek,ukuran
+BAN-042,Ban,Dunlop,31X10.5 R15
+BAN-186,Ban,Accelera,"30X9,5 R15"
+BAN-147,Ban,Hankook,265/60 R18
+BAN-255,Ban,Bridgestone,185/55 R16
+BAN-113,Ban,Sailun,205/60 R16
+BAN-279,Ban,Hankook,205/55 R16
+BAN-126,Ban,Delium,"33X10,5 R15"
+BAN-004,Ban,Sailun,195/55 R15
+BAN-237,Ban,Hankook,195/50 R15
+BAN-150,Ban,Sailun,185/70 R14
+BAN-016,Ban,Michelin,225/50 R18
+BAN-199,Ban,Dunlop,175/65 R14
+BAN-110,Ban,Hankook,225/55 R19
+BAN-273,Ban,Delium,"35X10,5 R15"
+BAN-017,Ban,,225/60 R18
+BAN-047,Ban,Hankook,265/60 R18
+BAN-014,Ban,Goodyear,750 R16
+BAN-282,Ban,Laufenn,265/70 R16
+BAN-075,Ban,Bridgestone,205/70 R15
+BAN-188,Ban,,235/55 R18
+BAN-265,Ban,Michelin,225/40 R18
+BAN-029,Ban,Bridgestone,205/65 R16
+BAN-151,Ban,Hankook,225/50 R18
+BAN-040,Ban,,235/70 R15
+BAN-254,Ban,Hankook,225/60 R17
+BAN-139,Ban,BFGoodrich,205/65 R15
+BAN-266,Ban,Laufenn,175/65 R14
+BAN-214,Ban,Hankook,195/55 R15
+BAN-192,Ban,Hankook,225/55 R17
+BAN-292,Ban,Bridgestone,175/65 R14
+BAN-308,Ban,Bridgestone,205/65 R15
+BAN-331,Ban,,235/75 R15
+BAN-006,Ban,BFGoodrich,285/75 R16
+BAN-210,Ban,Hankook,265/65 R17
+BAN-087,Ban,GT Radial,175/65 R14
+BAN-163,Ban,Hankook,185/55 R16
+BAN-052,Ban,Hankook,215/50 R17
+BAN-177,Ban,Hankook,31X10.5 R15
+BAN-101,Ban,,31X10.5 R15
+BAN-206,Ban,Hankook,30X9.5 R15
+BAN-026,Ban,Hankook,195/50 R15
+BAN-162,Ban,Bridgestone,235/70 R15
+BAN-059,Ban,Hankook,195/70 R14
+BAN-320,Ban,Hankook,185/70 R13
+BAN-161,Ban,Bridgestone,185/55 R15
+BAN-116,Ban,BFGoodrich,285/70 R17
+BAN-195,Ban,GT Radial,195/55 R15
+BAN-123,Ban,Sailun,205/70 R15
+BAN-102,Ban,Delium,31X10.5 R15
+BAN-015,Ban,BFGoodrich,285/75 R17
+BAN-306,Ban,BFGoodrich,225/65 R17
+BAN-118,Ban,Hankook,32X11.5 R15
+BAN-167,Ban,Hankook,235/65 R16
+BAN-321,Ban,Dunlop,235/60 R16
+BAN-235,Ban,Bridgestone,31X10.5 R15
+BAN-250,Ban,Bridgestone,165/65 R13
+BAN-069,Ban,BFGoodrich,285/55 R20
+BAN-298,Ban,Hankook,205/55 R17
+BAN-025,Ban,Bridgestone,205/55 R16
+BAN-224,Ban,Sailun,185/65 R15
+BAN-155,Ban,BFGoodrich,205/65 R16
+BAN-318,Ban,Michelin,205/75 R14
+BAN-106,Ban,Michelin,195/70 R14
+BAN-178,Ban,Sailun,165/80 R13
+BAN-062,Ban,Sailun,175/65 R15
+BAN-244,Ban,Hankook,255/45 R18
+BAN-003,Ban,Sailun,175 R13
+BAN-201,Ban,Bridgestone,235/60 R18
+BAN-226,Ban,Dunlop,215/60 R17
+BAN-322,Ban,Dunlop,265/70 R16
+BAN-246,Ban,Road X,175/65 R14
+BAN-121,Ban,GT Radial,165/80 R13
+BAN-125,Ban,Maxxis,100/80 R14
+BAN-124,Ban,Michelin,215/55 R17
+BAN-088,Ban,Bridgestone,195/55 R16
+BAN-289,Ban,Falken,205/70 R15
+BAN-175,Ban,Hankook,265/60 R18
+BAN-009,Ban,GT Radial,235/75 R15
+BAN-275,Ban,Sailun,185/55 R16
+BAN-203,Ban,Dunlop,175/70 R13
+BAN-144,Ban,Sailun,195/50 R15
+BAN-228,Ban,Dunlop,195/60 R15
+BAN-271,Ban,Road X,175 R13
+BAN-191,Ban,Dunlop,205/65 R16
+BAN-011,Ban,Bridgestone,195/65 R15
+BAN-070,Ban,GT Radial,33X12.5 R15
+BAN-327,Ban,,245/70 R16
+BAN-043,Ban,Dunlop,175/65 R14
+BAN-035,Ban,Sailun,225/65 R17
+BAN-095,Ban,Bridgestone,215/50 R17
+BAN-037,Ban,Dunlop,265/60 R18
+BAN-239,Ban,Sailun,195/65 R15
+BAN-276,Ban,Michelin,205/70 R15
+BAN-100,Ban,Bridgestone,185/65 R15
+BAN-031,Ban,Accelera,235/45 R19
+BAN-204,Ban,Bridgestone,225/75 R16
+BAN-333,Ban,GT Radial,195 R14
+BAN-243,Ban,Sailun,265/60 R18
+BAN-256,Ban,GT Radial,225/45 R17
+BAN-257,Ban,,235/60 R16
+BAN-274,Ban,Laufenn,195/60 R15
+BAN-323,Ban,Sailun,175 R13
+BAN-260,Ban,,
+BAN-034,Ban,GT Radial,1000X20
+BAN-326,Ban,Laufenn,165/80 R13
+BAN-281,Ban,Bridgestone,265/70 R16
+BAN-096,Ban,Accelera,225/35 R20
+BAN-293,Ban,Bridgestone,265/65 R17
+BAN-154,Ban,Aeolus,750 R16
+BAN-071,Ban,Dunlop,205/55 R16
+BAN-332,Ban,Hankook,225/75 R16
+BAN-166,Ban,Dunlop,175 R13
+BAN-065,Ban,Sailun,205/65 R15
+BAN-093,Ban,Laufenn,185/55 R15
+BAN-272,Ban,BFGoodrich,175/65 R14
+BAN-079,Ban,Forceum,165/80 R13
+BAN-314,Ban,Hankook,205/60 R16
+BAN-263,Ban,Michelin,235/65 R16
+BAN-097,Ban,Dunlop,205/65 R15
+BAN-041,Ban,BFGoodrich,215/55 R17
+BAN-200,Ban,BFGoodrich,185/65 R15
+BAN-072,Ban,Dunlop,185/70 R14
+BAN-240,Ban,Bridgestone,265/60 R18
+BAN-183,Ban,GT Radial,165/65 R13
+BAN-060,Ban,Hankook,"27X8,5 R14"
+BAN-193,Ban,Hankook,195/60 R16
+BAN-208,Ban,Dunlop,165/80 R13
+BAN-222,Ban,Laufenn,165/65 R13
+BAN-233,Ban,Hankook,185/65 R14
+BAN-064,Ban,Laufenn,205/45 R17
+BAN-262,Ban,Dunlop,165 R13
+BAN-119,Ban,Hankook,175/65 R15
+BAN-133,Ban,Michelin,225/75 R15
+BAN-242,Ban,Dunlop,185/70 R14
+BAN-057,Ban,Bridgestone,215/60 R17
+BAN-109,Ban,Bison,185 R14
+BAN-238,Ban,BFGoodrich,195/60 R16
+BAN-317,Ban,Gajah Tunggal,750 R15
+BAN-152,Ban,Laufenn,215/50 R17
+BAN-173,Ban,GT Radial,185/70 R14
+BAN-252,Ban,GT Radial,175/70 R12
+BAN-127,Ban,Dunlop,195/70 R14
+BAN-312,Ban,GT Radial,185/55 R15
+BAN-213,Ban,Hankook,205/70 R15
+BAN-107,Ban,Hankook,195/55 R16
+BAN-264,Ban,GT Radial,185/65 R15
+BAN-303,Ban,Hankook,185/55 R16
+BAN-164,Ban,Laufenn,205/50 R17
+BAN-063,Ban,Bridgestone,195 R14
+BAN-223,Ban,Laufenn,185/65 R15
+BAN-007,Ban,Laufenn,195/70 R14
+BAN-038,Ban,Laufenn,185/70 R14
+BAN-277,Ban,Laufenn,185/60 R15
+BAN-307,Ban,Dunlop,225/50 R18
+BAN-198,Ban,Dunlop,205/60 R16
+BAN-061,Ban,Gajah Tunggal,750 R16
+BAN-024,Ban,Hankook,215/50 R17
+BAN-086,Ban,Michelin,265/60 R18
+BAN-159,Ban,Dunlop,205/65 R16
+BAN-132,Ban,Gajah Tunggal,700 R14
+BAN-073,Ban,Gajah Tunggal,640 R13
+BAN-296,Ban,Gajah Tunggal,500 R12
+BAN-044,Ban,Hankook,225/40 R18
+BAN-284,Ban,Michelin,255/45 R18
+BAN-229,Ban,Hankook,235/50 R18
+BAN-055,Ban,Hankook,205/45 R17
+BAN-234,Ban,Hankook,205/50 R17
+BAN-269,Ban,Hankook,225/65 R17
+BAN-120,Ban,Michelin,205/55 R16
+BAN-313,Ban,Hankook,205/55 R16
+BAN-168,Ban,Laufenn,185/55 R16
+BAN-230,Ban,Hankook,215/65 R16
+BAN-247,Ban,Hankook,205/65 R16
+BAN-286,Ban,GT Radial,205/65 R15
+BAN-054,Ban,Hankook,185/60 R15
+BAN-074,Ban,Hankook,205/65 R15
+BAN-181,Ban,BFGoodrich,195/65 R15
+BAN-220,Ban,Hankook,195/65 R15
+BAN-141,Ban,GT Radial,205/70 R15
+BAN-194,Ban,Michelin,195 R15
+BAN-078,Ban,Hankook,195 R15
+BAN-146,Ban,GT Radial,27X8.5 R14
+BAN-295,Ban,Hankook,175/65 R14
+BAN-045,Ban,Hankook,185/80 R14
+BAN-324,Ban,Hankook,165/60 R14
+BAN-098,Ban,Michelin,195/75 R14
+BAN-197,Ban,Michelin,195 R14
+BAN-291,Ban,Michelin,185 R14
+BAN-050,Ban,Bridgestone,185 R14
+BAN-033,Ban,Hankook,185 R14
+BAN-319,Ban,Hankook,165/65 R13
+BAN-301,Ban,Hankook,165/80 R13
+BAN-179,Ban,Michelin,175 R13
+BAN-104,Ban,Hankook,175 R13
+BAN-300,Ban,Hankook,165 R13
+BAN-328,Ban,Dunlop,175/70 R12
+BAN-218,Ban,Hankook,235/60 R18
+BAN-285,Ban,Sailun,195/55 R16
+BAN-130,Ban,Falken,195/70 R14
+BAN-305,Ban,BFGoodrich,185/70 R14
+BAN-215,Ban,Bridgestone,195/50 R16
+BAN-032,Ban,Michelin,225/45 R18
+BAN-170,Ban,Hankook,175 R14
+BAN-232,Ban,Sailun,195/50 R16
+BAN-160,Ban,BFGoodrich,215/65 R16
+BAN-248,Ban,Dunlop,245/70 R16
+BAN-278,Ban,Bridgestone,195/70 R14
+BAN-018,Ban,Hankook,195/75 R14
+BAN-111,Ban,Falken,195/65 R15
+BAN-094,Ban,Bridgestone,195/65 R15
+BAN-051,Ban,Bridgestone,185/65 R14
+BAN-172,Ban,Bridgestone,185/60 R15
+BAN-189,Ban,Hankook,205/45 R17
+BAN-302,Ban,Dunlop,205/70 R15
+BAN-185,Ban,Dunlop,215/60 R17
+BAN-329,Ban,Michelin,205/65 R15
+BAN-249,Ban,Sailun,195 R14
+BAN-207,Ban,Sailun,165 R13
+BAN-134,Ban,Sailun,215/60 R16
+BAN-001,Ban,Bridgestone,205/55 R16
+BAN-231,Ban,Maxxis,70/90 R17
+BAN-309,Ban,Maxxis,110/90 R12
+BAN-012,Ban,Maxxis,90/80 R14
+BAN-297,Ban,Maxxis,80/90 R14
+BAN-049,Ban,Maxxis,120/70 R10
+BAN-148,Ban,Bridgestone,215/55 R17
+BAN-261,Ban,Maxxis,90/90 R14
+BAN-245,Ban,Maxxis,80/90 R17
+BAN-253,Ban,Laufenn,215/55 R17
+BAN-156,Ban,Dunlop,215/55 R17
+BAN-267,Ban,Sailun,175/70 R13
+BAN-081,Ban,Swallow,90/80 R17
+BAN-202,Ban,Maxxis,100/90 R12
+BAN-294,Ban,GT Radial,225/75 R16
+BAN-089,Ban,Bridgestone,235/65 R16
+BAN-112,Ban,Maxxis,140/70 R13
+BAN-153,Ban,Pirelli,80/90 R14
+BAN-028,Ban,Falken,205/65 R15
+BAN-010,Ban,Maxxis,120/70 R17
+BAN-068,Ban,Road X,185/65 R15
+BAN-149,Ban,Dunlop,195/50 R16
+BAN-046,Ban,Michelin,205/45 R17
+BAN-315,Ban,Michelin,235/50 R18
+BAN-225,Ban,Maxxis,110/90 R12
+BAN-030,Ban,IRC,100/80 R14
+BAN-008,Ban,Maxxis,130/70 R12
+BAN-270,Ban,Sailun,185/55 R15
+BAN-085,Ban,Maxxis,90/90 R14
+BAN-138,Ban,Maxxis,140/70 R14
+BAN-216,Ban,Dunlop,215/55 R17
+BAN-174,Ban,Dunlop,235/50 R18
+BAN-268,Ban,Maxxis,120/70 R12
+BAN-131,Ban,Dunlop,215/55 R17
+BAN-165,Ban,Sailun,195/55 R15
+BAN-090,Ban,Maxxis,120/70 R14
+BAN-258,Ban,Swallow,100/80_17
+BAN-036,Ban,Falken,215/55 R17
+BAN-143,Ban,Maxxis,130/70 R13
+BAN-169,Ban,Sailun,175/65 R14
+BAN-205,Ban,Bridgestone,205/60 R16
+BAN-099,Ban,Aeolus,750 R15
+BAN-304,Ban,GT Radial,195/65 R15
+BAN-115,Ban,Maxxis,100/80 R14
+BAN-117,Ban,GT Radial,175 R13
+BAN-157,Ban,Maxxis,80/90 R14
+BAN-180,Ban,Sailun,185/60 R15
+BAN-236,Ban,Accelera,33X12
+BAN-103,Ban,GT Radial,165 R13
+BAN-114,Ban,Laufenn,175/70 R13
+BAN-241,Ban,Hankook,215/60 R17
+BAN-020,Ban,,300 R8
+BAN-196,Ban,Accelera,235/55
+BAN-056,Ban,Maxxis,110/70 R13
+BAN-082,Ban,Swallow,750 R16
+BAN-137,Ban,Maxxis,90/80 R14
+BAN-290,Ban,,31X10.5 R15
+BAN-211,Ban,Dunlop,185 R14
+BAN-316,Ban,Bridgestone,225/65 R17
+BAN-092,Ban,Hankook,235/60 R16
+BAN-013,Ban,BFGoodrich,195/70 R14
+BAN-212,Ban,Laufenn,165/60 R14
+BAN-091,Ban,Bridgestone,225/55 R18
+BAN-084,Ban,BFGoodrich,185/55 R16
+BAN-122,Ban,Maxxis,110/70 R12
+BAN-080,Ban,Swallow,80/80 R17
+BAN-209,Ban,Bridgestone,205/65 R16
+BAN-287,Ban,Laufenn,185/70 R13
+BAN-182,Ban,Dunlop,215/65 R16
+BAN-053,Ban,Bridgestone,185/70 R14
+BAN-128,Ban,Dunlop,205/55 R17
+BAN-330,Ban,Dunlop,235/60 R16
+BAN-184,Ban,Dunlop,185/65 R15
+BAN-021,Ban,Bridgestone,195 R15
+BAN-187,Ban,Laufenn,195/65 R15
+BAN-158,Ban,Laufenn,205/55 R16
+BAN-022,Ban,Laufenn,195/50 R16
+BAN-066,Ban,GT Radial,185 R14
+BAN-221,Ban,Gajah Tunggal,550 R13
+BAN-076,Ban,Hankook,215/45 R17
+BAN-311,Ban,Hankook,215/55 R17
+BAN-299,Ban,Hankook,195/50 R16
+BAN-190,Ban,Michelin,205/65 R16
+BAN-019,Ban,Hankook,175/50 R15
+BAN-280,Ban,Hankook,185/55 R15
+BAN-077,Ban,Hankook,195/60 R15
+BAN-039,Ban,Bridgestone,205/65 R15
+BAN-058,Ban,Hankook,185/65 R15
+BAN-005,Ban,Maxxis,130/70 R17
+BAN-288,Ban,Hankook,185/60 R14
+BAN-219,Ban,Hankook,185/70 R14
+BAN-283,Ban,Hankook,195 R14
+BAN-227,Ban,Hankook,165/70 R13
+BAN-083,Ban,Hankook,175/70 R13
+BAN-135,Ban,Maxxis,90/80 R17
+BAN-067,Ban,Bridgestone,175 R13
+BAN-171,Ban,Bridgestone,165 R13
+BAN-002,Ban,Dunlop,155/80 R12
+BAN-023,Ban,Maxxis,80/80 R17
+BAN-142,Ban,Maxxis,275/65 R18
+BAN-217,Ban,Falken,185/65 R15
+BAN-048,Ban,Pirelli,90/90 R14
+BAN-027,Ban,Sailun,245/45 R17
+BAN-129,Ban,IRC,140/70 R14
+BAN-251,Ban,Sailun,235/65 R16
+BAN-259,Ban,GT Radial,195/70 R14
+BAN-136,Ban,Accelera,"33X12,5 R15"
+BAN-325,Ban,IRC,90/90 R14
+BAN-105,Ban,IRC,120/70 R14
+BAN-176,Ban,Bridgestone,205/50 R17
+BAN-108,Ban,Sailun,185 R14
+BAN-310,Ban,Aspira,100/80 R14
+BAN-145,Ban,Michelin,225/55 R19
+BAN-140,Ban,SP1,300 R17
