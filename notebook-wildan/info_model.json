@@ -1,0 +1,12 @@
+{
+  "versi_model": "lgbm-pooled-2026-12-15",
+  "dilatih_pada": "2026-12-18T08:51:32Z",
+  "horizon_minggu": 12,
+  "interval": 0.8,
+  "metrik": {
+    "wape": 46.4,
+    "mape": 55.1,
+    "wape_baseline": 49.9
+  },
+  "catatan": "Model LightGBM pooled, dilatih dari DATA SIMULASI (tanggal disebar artifisial dari satu rekap bulanan). WAPE/MAPE di atas untuk validasi pipeline, bukan akurasi produksi. WAPE dipakai sbg metrik utama karena data bertabur minggu terjual=0 (MAPE kurang stabil)."
+}
