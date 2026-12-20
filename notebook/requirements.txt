@@ -1,0 +1,10 @@
+# requirements.txt — Model Forecast Penjualan & Stok Ban (LightGBM Pooled)
+# Diuji & dijalankan dengan versi-versi berikut (lihat Dokumentasi_Model_Forecast_Ban_LightGBM.md).
+# Install: pip install -r requirements.txt
+
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+lightgbm>=4.5
+scikit-learn>=1.5
+joblib>=1.4
